@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Secure Access</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="login-body">
+
+  <div class="login-overlay"></div>
+
+  <div class="login-card">
+    <h2>Authorized Access Only</h2>
+
+    <img src="assets/parth.jpg" class="profile-pic" />
+
+    <p class="formal-name">Mr. Parth Chadha</p>
+
+    <input type="text" id="username" placeholder="Username" />
+    <input type="password" id="password" placeholder="Password" />
+
+    <button onclick="login()">Proceed</button>
+    <p id="error"></p>
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== LOGIN PAGE ===== */
+.login-body {
+  background: url("../assets/login-bg.jpg") center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.login-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+.login-card {
+  background: white;
+  padding: 30px;
+  width: 320px;
+  text-align: center;
+  border-radius: 10px;
+  z-index: 1;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.profile-pic {
+  width: 110px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.formal-name {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+input, button {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+button {
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#error {
+  color: red;
+}
+
+/* ===== CARD PAGE ===== */
+.card-body {
+  background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+  overflow-x: hidden;
+}
+
+/* SECTIONS */
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.hero {
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3em;
+}
+
+.hero h2 {
+  font-size: 2em;
+}
+
+.message {
+  font-size: 1.2em;
+  line-height: 1.6;
+}
+
+/* IMAGES */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* VIDEOS */
+.video-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+video {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* ICONS */
+.icons {
+  text-align: center;
+  font-size: 2em;
+}
+
+/* HEART RAIN */
+#hearts span {
+  position: fixed;
+  top: -10px;
+  font-size: 20px;
+  animation: fall linear forwards;
+  color: rgba(255, 0, 100, 0.5);
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
